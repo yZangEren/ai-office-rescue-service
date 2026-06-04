@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI办公急单服务</title>
+  <meta name="description" content="PPT、Excel、简历、文案、网页和脚本小工具急单服务。先沟通需求，再报价交付。">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1d2733;
+      --muted: #596574;
+      --line: #d8dde6;
+      --paper: #fbfaf6;
+      --panel: #ffffff;
+      --accent: #1b7f6b;
+      --warn: #c9443d;
+      --blue: #245ea8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+    main {
+      width: min(1040px, calc(100vw - 28px));
+      margin: 0 auto;
+      padding: 28px 0 42px;
+    }
+    header {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 24px;
+      align-items: stretch;
+      border-bottom: 3px solid var(--ink);
+      padding-bottom: 22px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 6vw, 70px);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+    .lead {
+      margin: 14px 0 0;
+      font-size: 20px;
+      color: var(--muted);
+      max-width: 760px;
+    }
+    .promise {
+      display: grid;
+      align-content: center;
+      gap: 10px;
+      padding: 18px;
+      border: 2px solid var(--ink);
+      background: #eef8f4;
+      min-height: 170px;
+    }
+    .promise b {
+      color: var(--accent);
+      font-size: 24px;
+    }
+    h2 {
+      margin: 28px 0 12px;
+      font-size: 23px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .card {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      padding: 16px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+    .price {
+      display: inline-block;
+      margin-bottom: 10px;
+      color: var(--warn);
+      font-size: 23px;
+      font-weight: 700;
+    }
+    ul, ol {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .step {
+      border-left: 5px solid var(--blue);
+      background: #eef5ff;
+      padding: 14px;
+    }
+    .pay {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .qr {
+      display: grid;
+      justify-items: center;
+      gap: 10px;
+      border: 2px solid var(--line);
+      background: var(--panel);
+      padding: 18px;
+      text-align: center;
+    }
+    .qr img {
+      width: min(260px, 82vw);
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+    .notice {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border: 1px solid #c4d8ce;
+      background: #f0faf5;
+      color: #254f41;
+    }
+    .danger {
+      border-color: #e4c7c5;
+      background: #fff4f2;
+      color: #6b2d27;
+    }
+    @media (max-width: 820px) {
+      main { width: min(100vw - 20px, 580px); padding-top: 16px; }
+      header, .grid, .flow, .pay { grid-template-columns: 1fr; }
+      .lead { font-size: 17px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <section>
+        <h1>AI办公急单服务</h1>
+        <p class="lead">PPT、Excel、简历、文案、网页和脚本小工具，能今天交付的今天做。先确认需求、交付物和价格，再付款开工。</p>
+      </section>
+      <aside class="promise">
+        <b>快速、清楚、可验收</b>
+        <span>适合临时汇报、求职材料、店铺海报、运营文案、表格整理和小工具修复。</span>
+        <span>不接违法违规、刷量作弊、代考代写、隐私查询、绕过平台安全限制。</span>
+      </aside>
+    </header>
+
+    <h2>今日可接</h2>
+    <section class="grid">
+      <article class="card">
+        <h3>模板包</h3>
+        <span class="price">19.9元</span>
+        <ul>
+          <li>PPT汇报结构模板</li>
+          <li>Excel公式/清洗模板</li>
+          <li>简历和文案救急模板</li>
+          <li>付款后发送压缩包</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>小急单</h3>
+        <span class="price">29.9-39元</span>
+        <ul>
+          <li>一句话/一段文案润色</li>
+          <li>简历摘要和自我介绍</li>
+          <li>一页PPT或一个Excel问题</li>
+          <li>10-30分钟给初稿</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>标准急单</h3>
+        <span class="price">49-129元+</span>
+        <ul>
+          <li>PPT 5-10页结构和排版建议</li>
+          <li>表格清洗、汇总、图表</li>
+          <li>简历/作品集深度修改</li>
+          <li>网页、脚本、报告另行报价</li>
+        </ul>
+      </article>
+    </section>
+
+    <h2>下单流程</h2>
+    <section class="flow">
+      <div class="step"><b>1. 发需求</b><br>目标、素材、截止时间、希望格式。</div>
+      <div class="step"><b>2. 报价确认</b><br>明确交付内容、时间和修改范围。</div>
+      <div class="step"><b>3. 付款开工</b><br>小单全款，大单可先付50%定金。</div>
+      <div class="step"><b>4. 交付验收</b><br>发初稿，包含一次合理修改。</div>
+    </section>
+
+    <p class="notice danger">请先在你看到本链接的原聊天窗口沟通确认，不建议未沟通直接付款。付款备注：AI急单 + 昵称。</p>
+
+    <h2>扫码付款</h2>
+    <section class="pay">
+      <div class="qr">
+        <b>微信收款</b>
+        <img src="assets/wechat.png" alt="微信收款码">
+        <span>备注：AI急单 + 昵称</span>
+      </div>
+      <div class="qr">
+        <b>支付宝收款</b>
+        <img src="assets/alipay.jpg" alt="支付宝收款码">
+        <span>备注：AI急单 + 昵称</span>
+      </div>
+    </section>
+
+    <p class="notice">也可收 USDT/USDC 等加密资产。请先确认币种、网络和金额；第一次必须小额测试，网络选错可能无法找回。</p>
+  </main>
+</body>
+</html>
